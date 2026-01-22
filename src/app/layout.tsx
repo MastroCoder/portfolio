@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
-import { NextUIProvider } from "@nextui-org/react";
+import { HeroUIProvider } from "@heroui/react";
 import ParticlesComponent from "@/components/ParticlesComponent";
 
 export const metadata: Metadata = {
@@ -20,9 +20,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={ibm_plex_mono.className}>
         <ParticlesComponent />  
-        <NextUIProvider>
-          {children}
-        </NextUIProvider>
+        {children}
       </body>
     </html>
   );

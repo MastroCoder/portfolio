@@ -28,37 +28,13 @@ export default function ParticlesComponent() {
     () => ({
       background: {
         color: {
-          value: "#f283b6",
+          value: "#22333b",
         },
       },
       fpsLimit: 120,
-      interactivity: {
-        events: {
-          onHover: {
-            enable: true,
-            mode: "repulse",
-          },
-          onClick:{
-            enable: true,
-            mode: "push"
-          }
-        },
-        modes: {
-          push: {
-            quantity: 4,
-          },
-          repulse: {
-            distance: 200,
-            duration: 0.4,
-          },
-        },
-      },
       particles: {
-        color: {
-          value: "#379634",
-        },
         links: {
-          color: "#f7ece1",
+          color: "#ecf0f1",
           distance: 150,
           enable: true,
           opacity: 0.8,
@@ -71,14 +47,14 @@ export default function ParticlesComponent() {
             default: OutMode.out,
           },
           random: false,
-          speed: 2,
+          speed: 1.5,
           straight: false,
         },
         number: {
           density: {
             enable: true,
           },
-          value: 200,
+          value: 150,
         },
         opacity: {
           value: 0.5,
@@ -87,7 +63,7 @@ export default function ParticlesComponent() {
           type: "circle",
         },
         size: {
-          value: { min: 0, max: 0 },
+          value: { min: 1, max: 2 },
         },
       },
       detectRetina: true,

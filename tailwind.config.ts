@@ -1,12 +1,34 @@
 import type { Config } from "tailwindcss";
-import { nextui } from "@nextui-org/react";
+import { heroui, HeroUIPluginConfig } from "@heroui/react";
+
+const heroUiConfig: HeroUIPluginConfig = {
+  prefix: "heroui",
+  addCommonColors: false,
+  defaultTheme: "light",
+  defaultExtendTheme: "light",
+  layout: {},
+  themes: {
+    light: {
+      colors: {
+        background: "#ecf0f1",
+        foreground: "#22333b"
+      },
+    },
+    dark: {
+      colors: {
+        background: "#22333b",
+        foreground: "#ecf0f1"
+      },
+    },
+  },
+}
 
 const config: Config = {
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
-    "./node_modules/@nextui-org/theme/dist/**/*.{js,ts,jsx,tsx}",
+    "./node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
     extend: {
@@ -18,6 +40,6 @@ const config: Config = {
     },
   },
   darkMode: "class",
-  plugins: [nextui()],
+  plugins: [heroui(heroUiConfig)],
 };
 export default config;
